@@ -40,7 +40,7 @@
 <body>
 <main>
 <h1>Ardhan: Privacy Policy</h1>
-<p class="updated">Last updated: 19 November 2026</p>
+<p class="updated">Last updated: 1 December 2026</p>
 <h2 id="1-who-i-am">1. Who I am</h2>
 <p>Ardhan is a card game, played mostly on your own, made and published by <strong>Ștefan Mihai Șerb</strong>, a private
   individual living in Romania ("I", "me"). For the small amount of personal data described in this
@@ -54,14 +54,19 @@
     ad measurement on Android: only if you allow it, the game tells TikTok and Meta that it was installed
     and opened and when you buy something, so that I can see which of my ads work (section 5.6). The
     iPhone, iPad, Steam and Microsoft Store versions send none of this.</li>
+  <li>From version 1.1.2, the Google Play version also uses two Google services: Google Play Games
+    Services, which keeps your achievements and leaderboard scores in your Play Games profile and sends
+    Google its own analytics and diagnostics (section 5.7), and the Play Integrity API, which checks Arena
+    results (section 5.5).</li>
   <li>Your progress is saved on your device. The game has no cloud save of its own (for Steam Cloud, see
     section 4).</li>
   <li>The game goes online only to download optional content from GitHub, to check for updates of
     content you already downloaded, and to talk to the store you got the game from (Google Play, Steam,
     the App Store or the Microsoft Store) about the game's optional in-app purchases. If you choose to
     play the optional Arena, it also talks to the Arena server (section 5.5). On Android, if you allow ad
-    measurement, it also talks to TikTok and Meta (section 5.6).</li>
-  <li>Outside the Arena, the game sends me nothing. I only receive what you send me yourself (for
+    measurement, it also talks to TikTok and Meta (section 5.6). On Google Play, the Microsoft Store and
+    the App Store it also asks whether a newer version is out (section 5.2).</li>
+  <li>Outside the Arena, the game sends me nothing that identifies you. I only receive what you send me yourself (for
     example an e-mail), the sales reports the stores give me, the ad reports TikTok and Meta give me
     (only totals per ad; section 5.6) and, if you play the Arena, your Arena data (section 5.5).</li>
 </ul>
@@ -93,6 +98,9 @@
   <li><strong>On Android only</strong>: your answer to the ad measurement question (allow or don't
     allow), when you gave it and which version of the question you saw, in a small file (ad_consent.cfg)
     next to the save. It is not part of a save code, so another device asks again.</li>
+  <li><strong>On Google Play only, from version 1.1.2</strong>: a small file (play_games_state.json)
+    recording which achievements, scores and counts the game has already sent to Google Play Games
+    Services, with your Play Games player ID only in scrambled (hashed) form (section 5.7).</li>
   <li><strong>Optional packs</strong> you downloaded (see section 5).</li>
   <li><strong>Share cards</strong> you saved: a picture of a finished run with the faction, the result,
     the act reached, the run's seed and one line of text. It contains nothing about you or your device.
@@ -122,8 +130,9 @@
   <li>Linux: ~/.local/share/Godot/app_userdata/Ardhan</li>
 </ul>
 <h2 id="5-when-the-game-uses-the-internet">5. When the game uses the internet</h2>
-<p>The game works offline. It connects to the internet only in the cases below. None of them goes to a
-  server of mine.</p>
+<p>The game works offline. It connects to the internet only in the cases below. Two of them go to my
+  Arena server: the version check in section 5.2, which carries nothing about you, and the optional
+  Arena in section 5.5.</p>
 <h3 id="5-1-optional-downloads-from-github">5.1 Optional downloads from GitHub</h3>
 <p>Some content is an optional download:</p>
 <ul>
@@ -149,6 +158,14 @@
 </ul>
 <p>It never starts a download of a pack you did not choose. If you have never installed a pack, the game
   makes none of these requests. You can avoid them at any time by playing offline.</p>
+<p><strong>Checks for a new version of the game.</strong> When the main menu opens, and again when the
+  game comes back to the front after at least 10 minutes, the game asks whether a newer version is out:
+  on Google Play through Google's in-app updates, on the Microsoft Store through the Store, and on the
+  App Store through Apple's public lookup (itunes.apple.com). On Google Play and the Microsoft Store it
+  then also asks my Arena server which version is the newest on that store. That request names only the
+  store; the server answers with a version number and a date and stores nothing about the request
+  (Cloudflare, which runs the server, sees your IP address as with any web request). Steam
+  updates the game itself, so the Steam version makes no such check.</p>
 <h3 id="5-3-purchases-through-the-store-you-got-the-game-from">5.3 Purchases through the store you got the game from</h3>
 <p>Every version of the game contains the purchase component of its own store, and talks to that store
   and to no other:</p>
@@ -177,7 +194,9 @@
   href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
   General Privacy Statement</a>, and each store under its own policy (section 6). I do not receive your
   IP address or any of these details. The only case in which the game sends an advertising identifier
-  is the ad measurement on Android in section 5.6, and only if you allow it.</p>
+  is the ad measurement on Android in section 5.6, and only if you allow it. The Google Play version
+  also identifies you to Google by your Play Games profile, if you have one (section 5.7), and sends
+  Google a device check with Arena results (section 5.5).</p>
 <h3 id="5-5-the-arena">5.5 The Arena (optional)</h3>
 <p>The Arena lets you battle decks that other players published, and lets them battle yours. It is
   optional: nothing below happens until you open the Arena. When you first do, the game creates an Arena
@@ -197,10 +216,22 @@
   for one minute; those counters are deleted when the minute is over. Cloudflare handles each request
   for me and, like any web service, sees your IP address and basic technical details of the request.
   The Arena asks for no e-mail, no real name and no store account.</p>
+<p><strong>Checking Arena results on Google Play (from version 1.1.2).</strong> To make cheating in the
+  Arena harder, the Google Play version asks Google's Play Integrity API to vouch for each Arena match
+  result it reports. Google's service on your device collects what it needs for that answer: a
+  fingerprint (hash) of the match report, the app's name, version and signing certificate, whether this
+  copy of the game came from Google Play, and a check of the device made by Google Play services. It
+  returns a sealed token, which the game sends with the match report. My Arena server asks Google to open
+  the token and stores the result next to your Arena player: for each checked report, whether the app,
+  the store licence and the device passed and the time; and for your Arena player, counts of passed and
+  failed checks. Google's page says this data is encrypted, is not passed to third parties and is
+  deleted after a fixed period. The result can be used to keep a player whose reports keep failing the
+  check off the Arena leaderboards. It is not used for anything else, and it does not touch your cards,
+  runs or purchases. The iPhone, iPad, Steam and Microsoft Store versions send no such check.</p>
 <p>You can unpublish your deck in the Arena at any time. You can delete your Arena player in the game:
   open the Arena, tap Settings, then Delete my Arena player. This permanently removes your Arena name and
-  ID, your published deck, your Arena match history, streaks and Legend ribbons, and any unclaimed Arena
-  rewards, from my Arena server and from your device; your cards, decks, runs, gold and shards are not
+  ID, your published deck, your Arena match history, streaks and Legend ribbons, any unclaimed Arena
+  rewards along with the results of the integrity checks, from my Arena server and from your device; your cards, decks, runs, gold and shards are not
   affected. If you cannot open the game, e-mail me your Arena ID and I will delete it for you.</p>
 <h3 id="5-6-ad-measurement-on-android">5.6 Ad measurement on Android (only if you allow it)</h3>
 <p>I advertise Ardhan on TikTok and on Meta's apps (Facebook, Instagram). To learn which of these ads
@@ -249,6 +280,35 @@
 <p><strong>Other versions.</strong> The iPhone and iPad version, and the Windows and Linux versions on
   Steam and the Microsoft Store, do not contain these components, do not ask the question and send none
   of this.</p>
+<h3 id="5-7-google-play-games-services">5.7 Google Play Games Services (Google Play only, from version 1.1.2)</h3>
+<p>The Google Play version contains Google's Play Games library, so that your achievements and scores
+  appear in Google Play Games. The game shows no sign-in screen of its own. If your device has a Play
+  Games profile, Google signs you in when the game starts and may show a short welcome banner. If you
+  have no profile, or Google does not sign you in, the game sends nothing to Play Games and works the
+  same.</p>
+<p><strong>What is sent while you are signed in</strong>, from your device to Google:</p>
+<ul>
+  <li>the achievements you have unlocked, including the ones you earned before version 1.1.2, and the
+    progress of the ones that count up;</li>
+  <li>your best values for seven leaderboards: match wins, runs won, Arena wins, biggest hit, deepest New
+    Game+, best run gold and best Daily Game score;</li>
+  <li>counts of things you do in the game, such as runs and matches finished and won, bosses and elites
+    defeated, cards played, damage dealt, Daily Games finished, and Arena matches played and won.</li>
+</ul>
+<p>Google stores this under your Play Games profile, together with your Play Games player ID and gamer
+  name. Other players see your achievements and scores according to your profile's visibility setting
+  (everyone, friends only or only you), which you choose in Play Games. The game does not read your
+  friends list and keeps no cloud save in Play Games.</p>
+<p><strong>Sent whether you are signed in or not.</strong> Google's library sends Google its own
+  analytics and diagnostics, which Google uses to keep the library stable and to improve its
+  products.</p>
+<p><strong>What I see.</strong> The game sends none of this to me or to my Arena server. Play Console
+  shows me statistics about the game's achievements, leaderboards and events, and the leaderboards are
+  public in the same way they are for other players.</p>
+<p><strong>Your choices.</strong> You can change who sees your Play Games profile, and delete your Play
+  Games data, in your Play Games profile (play.google.com/games/profile) or your Google Account. Google
+  handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  The iPhone, iPad, Steam and Microsoft Store versions do not contain this library.</p>
 <h2 id="6-purchases-and-the-stores">6. Purchases and the stores</h2>
 <ul>
   <li><strong>The same optional in-app purchases on every store</strong>: hero skins, faction looks, card
@@ -297,8 +357,9 @@
     anyone from them.</li>
 </ul>
 <ul>
-  <li><strong>Arena data.</strong> If you play the Arena, the data in section 5.5. I use it only to run
-    the Arena.</li>
+  <li><strong>Arena data.</strong> If you play the Arena, the data in section 5.5, including the results
+    of the integrity checks on the Google Play version. I use it only to run the Arena and to keep it
+    fair.</li>
   <li><strong>Ad reports.</strong> TikTok and Meta show me how many installs and purchases came from each
     of my ads (section 5.6). These are totals; they do not show me who you are or your advertising
     ID.</li>
@@ -314,8 +375,11 @@
   <li>Keeping store reports for accounting and tax: a legal obligation (Article 6(1)(c)).</li>
   <li>Making the downloads you ask for: providing the content you requested (Article 6(1)(b)).</li>
   <li>Running the Arena when you choose to play it: providing the feature you asked for (Article
-    6(1)(b)); the per-minute counters against abuse: my legitimate interest in keeping the Arena working
-    and safe (Article 6(1)(f)).</li>
+    6(1)(b)); the per-minute counters against abuse and the integrity checks on Arena results: my
+    legitimate interest in keeping the Arena working and fair (Article 6(1)(f)).</li>
+  <li>Sending your achievements and scores to Google Play Games Services when Google has signed you in:
+    providing the feature (Article 6(1)(b)). Google's own analytics and diagnostics are Google's
+    processing under its policy.</li>
   <li>Update checks for packs you installed: my legitimate interest in keeping the content you chose
     complete and working (Article 6(1)(f)). You can object, or simply play offline.</li>
   <li>Ad measurement on Android: your consent (Article 6(1)(a)), given with the Allow button. You can
@@ -328,7 +392,10 @@
     purchase).</li>
   <li>Store reports: as long as Romanian tax and accounting law requires.</li>
   <li>Arena data: while the Arena runs, or until you delete your Arena player in the game (or ask me to); the per-minute
-    counters: one minute.</li>
+    counters: one minute. The integrity result of each checked report: 30 days; the pass and fail counts
+    of your Arena player: until you delete your Arena player.</li>
+  <li>Play Games data: Google keeps it under your Play Games profile until you delete it there (section
+    5.7). The game's file on your device goes when you uninstall the game.</li>
   <li>Ad measurement data: I do not keep it. TikTok and Meta keep it as their privacy policies describe,
     and the ad reports I see hold totals only.</li>
   <li>Everything on your device: until you delete it (see section 4).</li>
@@ -336,9 +403,10 @@
 <h2 id="10-who-else-is-involved">10. Who else is involved</h2>
 <p>I do not share personal data with anyone, except that my e-mail provider stores my e-mails for me and
   Cloudflare runs the Arena server for me (section 5.5). On Android, if you allow ad measurement, the
-  game sends the data in section 5.6 to TikTok and Meta.
-  The stores, GitHub, TikTok and Meta act on their own account, under their own privacy policies
-  (sections 5 and 6).
+  game sends the data in section 5.6 to TikTok and Meta. On Google Play, from version 1.1.2, Google
+  receives the Play Games data in section 5.7 and the integrity checks in section 5.5.
+  The stores, GitHub, Google, TikTok and Meta act on their own account, under their own privacy
+  policies (sections 5 and 6).
   Some of them, and possibly my e-mail provider, are based in, or process data in, the United States;
   their policies explain how they protect data sent outside the European Union.</p>
 <h2 id="11-permissions-and-backups">11. Permissions and backups</h2>
@@ -363,9 +431,10 @@
   the backup code in Settings.</p>
 <h2 id="12-children">12. Children</h2>
 <p>Ardhan is a fantasy card game with fantasy combat, made for players aged 13 and older. It is not
-  directed at children under 13. Apart from the optional Arena (section 5.5) and, on Android, the ad
-  measurement that runs only if the player allows it (section 5.6), the game collects no personal data
-  from anyone, children included.
+  directed at children under 13. Apart from the optional Arena (section 5.5), on Android the ad
+  measurement that runs only if the player allows it (section 5.6), and on Google Play the Play Games
+  data that Google keeps under the player's own Play Games profile (section 5.7), the game collects no
+  personal data from anyone, children included.
   Please do not send me personal data about a child. If you are a parent and believe your child sent me
   personal data, write to me and I will delete it.</p>
 <h2 id="13-your-rights">13. Your rights</h2>
