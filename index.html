@@ -93,6 +93,11 @@
   .card h3 { font-size: 1.15rem; color: var(--ink); margin-bottom: 6px; }
   .card p { margin: 0; color: var(--muted); font-size: 0.98rem; }
   .card .num { color: var(--gold2); }
+  .feat { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .feat .card { padding: 0; overflow: hidden; }
+  .feat .card img { display: block; width: 100%; height: auto; aspect-ratio: 33 / 16; object-fit: cover; }
+  .feat .card .in { padding: 16px 20px 20px; }
+  .feat .card .kick { color: var(--gold2); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
 
   .shots { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
   .shots figure { margin: 0; }
@@ -143,6 +148,7 @@
   <div class="wrap">
     <a class="brand" href="./">ARDHAN</a>
     <nav>
+      <a class="hide-s" href="#new">New</a>
       <a class="hide-s" href="#game">The game</a>
       <a class="hide-s" href="#screenshots">Screenshots</a>
       <a href="#get">Download</a>
@@ -171,6 +177,49 @@
       It is not yet available in EU countries.</p>
   </div>
 </div>
+
+<section id="new" class="alt">
+  <div class="wrap">
+    <h2>Beat the six acts, then keep playing</h2>
+    <p class="lead">The campaign is where it starts. These three are what bring players back every day.</p>
+    <div class="feat">
+      <div class="card">
+        <img src="presskit/media/Ardhan_living_cards_trio_660x320.gif" width="660" height="320" loading="lazy" decoding="async"
+             alt="Three living cards: the pictures move inside the card frames">
+        <div class="in">
+          <p class="kick">Living cards</p>
+          <h3>Your cards come to life</h3>
+          <p>The picture on a living card moves, in your hand during a battle and in the Collection. Unlock them
+            with gold and watch your favourite deck move. They change the look only: a living card is exactly
+            as strong as a still one.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="presskit/img/arena.jpg" width="1920" height="1080" loading="lazy" decoding="async"
+             alt="The Arena screen with the daily board of players and their win streaks">
+        <div class="in">
+          <p class="kick">Arena</p>
+          <h3>Put your best deck up against everyone</h3>
+          <p>Publish a deck and let other players try to break it, then go after theirs. Win 3 in a row for a
+            Bonus and 6 for a Boost. A new board starts every day, and when the day ends the top three
+            players win gold and shards.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="presskit/img/boss.jpg" width="1920" height="1080" loading="lazy" decoding="async"
+             alt="A boss fight against the Pale Regent, with three minions on each side">
+        <div class="in">
+          <p class="kick">Tourney</p>
+          <h3>Same cards for everyone, so only your play counts</h3>
+          <p>A Tourney opens every three days for 48 hours. In The Even Field every player gets the same deck
+            and the same rival, dealt in the same order. In Boss for a day you are the boss, and three heroes
+            come at you one after another. The rewards are fixed and entry is free.</p>
+        </div>
+      </div>
+    </div>
+    <p class="note center">The Arena needs an internet connection. The rest of the game plays offline.</p>
+  </div>
+</section>
 
 <section id="game">
   <div class="wrap">
