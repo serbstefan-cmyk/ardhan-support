@@ -1,0 +1,27 @@
+Ardhan 1.1.9: traços de herói
+
+Depois dos chefes do ato 1 e do ato 4, escolhes um de três traços e o teu herói mantém-no no resto do Embate.
+
+16 de dezembro de 2026
+
+O Ardhan, um roguelike de construção de baralho para um jogador, feito por uma só pessoa, Ștefan Mihai Șerb, recebe a versão 1.1.9. Depois dos chefes do ato 1 e do ato 4 escolhes um de três traços e o teu herói mantém-no no resto do Embate. O mapa lista os traços que tens e o ecrã Herói mostra o que o próximo nível abre.
+
+Os seis traços:
+- Couro Grosso: Começa cada batalha com 3 de armadura.
+- Mãos Rápidas: O teu primeiro poder heroico de cada batalha custa menos 1.
+- Olho Aguçado: Na primeira vez que usares o teu poder heroico em cada batalha, compra 1 carta.
+- Robusto: Ganha 5 de vida máxima e cura 5 de vida agora.
+- Respiro Fundo: Cura 3 de vida após cada batalha vencida.
+- Última Resistência: Uma vez por batalha, quando o teu herói cai a 10 de vida ou menos, ganha 5 de armadura.
+
+Novo jogo: o ecrã de fações está mais limpo. O herói escolhido tem um retrato grande e cada bloco de fação mostra uma só linha curta. O poder heroico e as palavras-chave estão em Detalhes. O painel Mais do menu principal tem uma opção nova: Junta-te ao Discord de Ardhan. O servidor está em inglês. As falas de todas as línguas têm um volume mais uniforme e já não começam nem acabam de repente. As falas que estavam demasiado altas já não distorcem. Definições tem uma opção nova: Narração em inglês. Ativa-a para ouvir as vozes em inglês enquanto o texto fica na tua língua. Corrigimos vários bugs.
+
+No Ardhan, as batalhas decorrem num tabuleiro com lacaios, feitiços, poder de herói e curva de mana. Cada jogo atravessa mapas ramificados ao longo de seis atos, com um chefe no fim de cada um. Há 12 fações, 433 cartas colecionáveis e 72 relíquias, além de Ascensão 1-15, o modo Heroico e uma Arena online opcional. Interface, legendas e narração existem em nove línguas, incluindo o português europeu.
+
+O Ardhan é gratuito no Google Play, na Steam e na Microsoft Store. A loja vende fações, artigos cosméticos e moeda, e cada compra mostra o que dá antes de se pagar. Não há caixas de recompensas nem prémios aleatórios pagos. Na App Store (iPhone e iPad), o Ardhan é uma edição paga que inclui as Feras e os Demónios.
+
+A versão 1.1.9 já pode ser transferida gratuitamente no Google Play (Android), na Steam (Windows e Linux) e na Microsoft Store (Windows). Na App Store, a atualização 1.1.9 aguarda a revisão da Apple. A edição da App Store ainda não está disponível nos países da UE.
+
+Capturas de ecrã dos traços de herói e do jogo: https://serbstefan-cmyk.github.io/ardhan-support/presskit/
+
+Ștefan Mihai Șerb, contact@unitechdigital.net

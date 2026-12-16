@@ -1,0 +1,27 @@
+Ardhan 1.1.9 adds hero traits: beat a boss, pick one of three traits, keep it for the rest of the War
+
+After the act 1 and act 4 bosses, the player picks a trait for the hero. The update is out now on Android and PC; the App Store update is waiting for Apple's review.
+
+December 16, 2026
+
+Ardhan, a single-player roguelike deckbuilder made by one developer, Ștefan Mihai Șerb, has a new update, version 1.1.9. Its main addition is hero traits. After the boss of act 1 and again after the boss of act 4, the player picks one of three traits, and the hero keeps it for the rest of the War, the game's name for a full run. The run map lists the traits the hero holds, and the Hero screen shows what the next hero level opens.
+
+There are six traits:
+- Thick Hide: Start each battle with 3 Armor.
+- Quick Hands: Your first hero power each battle costs 1 less.
+- Keen Eye: The first time you use your hero power each battle, draw 1 card.
+- Hardy: Gain 5 maximum Health and restore 5 Health now.
+- Deep Breath: Restore 3 Health after each battle you win.
+- Last Stand: Once each battle, when your hero falls to 10 Health or less, gain 5 Armor.
+
+The faction screen in New Game is cleaner, with a big portrait of the picked hero; hero powers and keywords are under Details. A new entry under More on the main menu opens the Ardhan Discord server, which is in English. Voice lines in every language have a more even volume. A new Settings switch, Narration in English, plays the voices in English while the text stays in the player's language. The update also fixes various bugs.
+
+In Ardhan, battles are fought on a board with minions, spells, hero powers and a mana curve. Each run crosses branching maps, and every one of the six acts ends with a boss. The game has 12 factions, 433 collectible cards and 72 relics, plus Ascension levels 1 to 15, a Heroic mode and an optional online Arena. The game is translated into nine languages, with voice narration in all of them.
+
+Ardhan is free to play on Google Play, Steam and the Microsoft Store. The shop sells factions, cosmetics and currency, and every purchase shows what it gives before you pay. There are no loot boxes and no paid random rewards. On the App Store, for iPhone and iPad, Ardhan is a paid edition that includes the Beasts and the Demons.
+
+Version 1.1.9 is available now on Google Play for Android, on Steam for Windows and Linux, and on the Microsoft Store for Windows. On the App Store, the 1.1.9 update is waiting for Apple's review. The App Store edition is not yet available in EU countries.
+
+Screenshots of hero traits and of the rest of the game: https://serbstefan-cmyk.github.io/ardhan-support/presskit/
+
+Ștefan Mihai Șerb, contact@unitechdigital.net

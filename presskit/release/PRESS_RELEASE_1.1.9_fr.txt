@@ -1,0 +1,27 @@
+Ardhan 1.1.9 : traits de héros
+
+Après les boss de l'acte 1 et de l'acte 4, vous choisissez un trait parmi trois et votre héros le garde pour le reste du Choc.
+
+16 décembre 2026
+
+Ardhan, un deckbuilder roguelike solo développé par une seule personne, Ștefan Mihai Șerb, passe en version 1.1.9. Après les boss de l'acte 1 et de l'acte 4 vous choisissez un trait parmi trois et votre héros le garde pour le reste du Choc. La carte liste vos traits et l'écran Héros montre ce qu'ouvre le niveau suivant.
+
+Les six traits :
+- Cuir Épais : Commencez chaque bataille avec 3 points d'armure.
+- Mains Lestes : Votre premier pouvoir héroïque de chaque bataille coûte 1 de moins.
+- Œil Vif : La première fois que vous utilisez votre pouvoir héroïque à chaque bataille, piochez 1 carte.
+- Robuste : Gagnez 5 Santé max et récupérez 5 Santé tout de suite.
+- Grand Souffle : Récupérez 3 Santé après chaque bataille gagnée.
+- Dernier Rempart : Une fois par bataille, quand votre héros tombe à 10 Santé ou moins, gagnez 5 points d'armure.
+
+Nouvelle partie : l'écran des factions est plus clair. Le héros choisi a un grand portrait et chaque tuile de faction n'affiche qu'une ligne courte. Le pouvoir héroïque et les mots-clés sont dans Détails. Le panneau Plus du menu principal a une nouvelle entrée : Rejoindre le Discord d'Ardhan. Le serveur est en anglais. Les voix de toutes les langues ont un volume plus égal et ne commencent ni ne s'arrêtent plus brusquement. Les répliques trop fortes ne saturent plus. Paramètres a un nouvel interrupteur : Narration en anglais. Activez-le pour entendre les voix en anglais pendant que le texte reste dans votre langue. Correction de divers bugs.
+
+Dans Ardhan, on se bat sur un plateau avec des serviteurs, des sorts, un pouvoir héroïque et une courbe de mana. Chaque partie suit un parcours à embranchements sur six actes, et chaque acte se termine par un boss. Le jeu compte 12 factions, 433 cartes à collectionner et 72 reliques, avec Ascension 1-15, un mode Héroïque et une Arène en ligne facultative. L'interface, les sous-titres et la narration vocale existent en neuf langues, dont le français.
+
+Ardhan est gratuit sur Google Play, Steam et le Microsoft Store. La boutique vend des factions, des objets cosmétiques et de la monnaie, et chaque achat affiche ce qu'il donne avant le paiement. Il n'y a ni coffres à butin ni récompenses aléatoires payantes. Sur l'App Store (iPhone et iPad), Ardhan est une édition payante qui inclut les Bêtes et les Démons.
+
+La version 1.1.9 est disponible gratuitement sur Google Play (Android), sur Steam (Windows et Linux) et sur le Microsoft Store (Windows). Sur l'App Store, la mise à jour 1.1.9 attend la validation d'Apple. L'édition App Store n'est pas encore disponible dans les pays de l'UE.
+
+Captures d'écran des traits de héros et du jeu : https://serbstefan-cmyk.github.io/ardhan-support/presskit/
+
+Ștefan Mihai Șerb, contact@unitechdigital.net

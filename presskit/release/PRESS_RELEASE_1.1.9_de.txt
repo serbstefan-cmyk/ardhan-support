@@ -1,0 +1,27 @@
+Ardhan 1.1.9: Heldeneigenschaften
+
+Nach den Bossen von Akt 1 und Akt 4 wählst du eine von drei Eigenschaften, die dein Held für den Rest des Waffengangs behält.
+
+16. Dezember 2026
+
+Ardhan, ein Roguelike-Deckbuilder für eine Person, den Ștefan Mihai Șerb allein entwickelt, ist in Version 1.1.9 erschienen. Nach den Bossen von Akt 1 und Akt 4 wählst du eine von drei Eigenschaften und dein Held behält sie für den Rest des Waffengangs. Die Karte zeigt deine Eigenschaften und der Held-Bildschirm zeigt was die nächste Stufe öffnet.
+
+Die sechs Eigenschaften:
+- Dickes Fell: Beginne jeden Kampf mit 3 Rüstung.
+- Flinke Hände: Deine erste Heldenkraft in jedem Kampf kostet 1 weniger.
+- Scharfes Auge: Wenn du in einem Kampf zum ersten Mal deine Heldenkraft einsetzt, ziehe 1 Karte.
+- Zäh: Erhalte 5 maximales Leben und heile sofort 5 Leben.
+- Tiefer Atemzug: Heile nach jedem gewonnenen Kampf 3 Leben.
+- Letztes Gefecht: Einmal pro Kampf: Fällt dein Held auf 10 Leben oder weniger, erhältst du 5 Rüstung.
+
+Neues Spiel: Der Fraktionsbildschirm ist aufgeräumter. Der gewählte Held hat ein großes Porträt und jede Fraktionskachel zeigt nur eine kurze Zeile. Die Heldenkraft und die Schlüsselwörter stehen unter Details. Das Mehr-Fenster im Hauptmenü hat einen neuen Eintrag: Tritt dem Ardhan-Discord bei. Der Server ist auf Englisch. Die Sprachausgabe hat in allen Sprachen eine gleichmäßigere Lautstärke und beginnt oder endet nicht mehr abrupt. Zu laute Aufnahmen verzerren nicht mehr. Einstellungen hat einen neuen Schalter: Erzählung auf Englisch. Schalte ihn ein um die Stimmen auf Englisch zu hören während der Text in deiner Sprache bleibt. Diverse Fehler behoben.
+
+In Ardhan wird auf einem Spielfeld gekämpft, mit Dienern, Zaubern, Heldenkraft und Manakurve. Jeder Lauf führt über verzweigte Routen durch sechs Akte, und am Ende jedes Akts wartet ein Boss. Das Spiel hat 12 Fraktionen, 433 sammelbare Karten und 72 Relikte, dazu Aufstieg 1-15, den Modus Heroisch und eine optionale Online-Arena. Oberfläche, Untertitel und Sprachausgabe gibt es in neun Sprachen, auch auf Deutsch.
+
+Ardhan ist kostenlos auf Google Play, Steam und im Microsoft Store. Im Shop gibt es Fraktionen, kosmetische Inhalte und Spielwährung, und jeder Kauf zeigt vor dem Bezahlen, was er enthält. Es gibt keine Lootboxen und keine bezahlten Zufallsbelohnungen. Im App Store (iPhone und iPad) ist Ardhan eine kostenpflichtige Ausgabe, die die Wildtiere und die Dämonen enthält.
+
+Version 1.1.9 ist ab sofort kostenlos auf Google Play (Android), auf Steam (Windows und Linux) und im Microsoft Store (Windows) erhältlich. Im App Store wartet das Update 1.1.9 auf die Prüfung durch Apple. Die App-Store-Ausgabe ist in den Ländern der EU noch nicht erhältlich.
+
+Screenshots der Heldeneigenschaften und des Spiels: https://serbstefan-cmyk.github.io/ardhan-support/presskit/
+
+Ștefan Mihai Șerb, contact@unitechdigital.net
