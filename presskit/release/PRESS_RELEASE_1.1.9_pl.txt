@@ -4,7 +4,7 @@ Po bossach aktu 1 i aktu 4 wybierasz jedną z trzech cech, a bohater zachowa ją
 
 16 grudnia 2026
 
-Ardhan, jednoosobowa gra roguelike z budowaniem talii, którą w pojedynkę tworzy Ștefan Mihai Șerb, dostała wersję 1.1.9. Po bossach aktu 1 i aktu 4 wybierasz jedną z trzech cech a twój bohater zachowa ją do końca Starcia. Mapa pokazuje twoje cechy a ekran Bohater pokazuje co odblokuje następny poziom.
+Ardhan, jednoosobowa gra roguelike z budowaniem talii, którą w pojedynkę tworzy Ștefan Mihai Șerb, dostała wersję 1.1.9. Po bossach aktu 1 i aktu 4 wybierasz jedną z trzech cech, a bohater zachowa ją do końca Starcia. Mapa je pokazuje, a ekran Bohater mówi, co odblokuje następny poziom.
 
 Sześć cech:
 - Gruba Skóra: Zaczynasz każdą bitwę z 3 pancerza.
@@ -14,7 +14,7 @@ Sześć cech:
 - Głęboki Oddech: Odzyskaj 3 zdrowia po każdej wygranej bitwie.
 - Ostatni Bastion: Raz na bitwę, gdy twój bohater spadnie do 10 zdrowia lub mniej, zyskaj 5 pancerza.
 
-Nowa gra: ekran frakcji jest bardziej przejrzysty. Wybrany bohater ma duży portret a każdy kafelek frakcji pokazuje jedną krótką linijkę. Moc bohatera i słowa kluczowe są w Szczegółach. Panel Więcej w menu głównym ma nową pozycję: Dołącz do Discorda Ardhan. Serwer jest po angielsku. Kwestie głosowe we wszystkich językach mają bardziej wyrównaną głośność i nie zaczynają się ani nie urywają nagle. Zbyt głośne nagrania nie są już zniekształcone. Ustawienia mają nowy przełącznik: Narracja po angielsku. Włącz go a głosy będą po angielsku podczas gdy tekst zostanie w twoim języku. Naprawiono różne błędy.
+Nowa gra ma bardziej przejrzysty ekran frakcji z dużym portretem bohatera. Dołącz do Discorda Ardhan z panelu Więcej w menu głównym (po angielsku). Głosy mają bardziej wyrównaną głośność. Nowość w Ustawieniach: Narracja po angielsku. Naprawiono różne błędy.
 
 W Ardhan walczy się na planszy, stronnikami, zaklęciami i mocą bohatera, pilnując krzywej many. Każda wyprawa prowadzi przez rozgałęzione mapy sześciu aktów, a na końcu każdego aktu czeka boss. Gra ma 12 frakcji, 433 karty kolekcjonerskie i 72 relikwie, do tego Wniebowstąpienie 1-15, tryb heroiczny i opcjonalną Arenę online. Interfejs, napisy i narracja głosowa są dostępne w dziewięciu językach, w tym po polsku.
 

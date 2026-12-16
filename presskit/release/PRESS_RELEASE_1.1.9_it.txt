@@ -4,7 +4,7 @@ Dopo i boss dell'Atto 1 e dell'Atto 4 scegli uno di tre tratti e il tuo eroe lo 
 
 16 dicembre 2026
 
-Ardhan, un deckbuilder roguelike per giocatore singolo sviluppato da una sola persona, Ștefan Mihai Șerb, si aggiorna alla versione 1.1.9. Dopo i boss dell'Atto 1 e dell'Atto 4 scegli uno di tre tratti e il tuo eroe lo conserva per il resto della Guerra. La mappa elenca i tratti che hai e la schermata Eroe mostra cosa sblocca il livello successivo.
+Ardhan, un deckbuilder roguelike per giocatore singolo sviluppato da una sola persona, Ștefan Mihai Șerb, si aggiorna alla versione 1.1.9. Dopo i boss dell'Atto 1 e dell'Atto 4 scegli uno di tre tratti e il tuo eroe lo conserva per il resto della Guerra. La mappa li mostra e la schermata Eroe dice cosa sblocca il livello successivo.
 
 I sei tratti:
 - Pelle Dura: Inizi ogni battaglia con 3 Armatura.
@@ -14,7 +14,7 @@ I sei tratti:
 - Respiro Profondo: Cura 3 PS dopo ogni battaglia vinta.
 - Ultima Resistenza: Una volta per battaglia, quando il tuo eroe scende a 10 PS o meno, ottieni 5 Armatura.
 
-Nuova partita: la schermata delle fazioni è più pulita. L'eroe scelto ha un grande ritratto e ogni riquadro di fazione mostra una sola riga breve. Il Potere eroe e le parole chiave sono in Dettagli. Il pannello Altro del menu principale ha una nuova voce: Unisciti al Discord di Ardhan. Il server è in inglese. Le voci di tutte le lingue hanno un volume più uniforme e non iniziano né finiscono più di colpo. Le battute troppo forti non distorcono più. Impostazioni ha un nuovo interruttore: Narrazione in inglese. Attivalo per sentire le voci in inglese mentre il testo resta nella tua lingua. Corretti vari bug.
+Nuova partita ha una schermata delle fazioni più pulita con un grande ritratto dell'eroe. Unisciti al Discord di Ardhan da Altro nel menu principale (in inglese). Le voci hanno un volume più uniforme. Novità in Impostazioni: Narrazione in inglese. Corretti vari bug.
 
 In Ardhan si combatte su un campo con servitori, incantesimi, potere eroico e curva di mana. Ogni partita attraversa mappe ramificate lungo sei atti, e alla fine di ogni atto c'è un boss. Il gioco ha 12 fazioni, 433 carte collezionabili e 72 reliquie, più Ascensione 1-15, la modalità Eroica e un'Arena online facoltativa. Interfaccia, sottotitoli e narrazione sono disponibili in nove lingue, italiano compreso.
 

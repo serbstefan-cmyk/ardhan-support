@@ -4,7 +4,7 @@ Nach den Bossen von Akt 1 und Akt 4 wählst du eine von drei Eigenschaften, die 
 
 16. Dezember 2026
 
-Ardhan, ein Roguelike-Deckbuilder für eine Person, den Ștefan Mihai Șerb allein entwickelt, ist in Version 1.1.9 erschienen. Nach den Bossen von Akt 1 und Akt 4 wählst du eine von drei Eigenschaften und dein Held behält sie für den Rest des Waffengangs. Die Karte zeigt deine Eigenschaften und der Held-Bildschirm zeigt was die nächste Stufe öffnet.
+Ardhan, ein Roguelike-Deckbuilder für eine Person, den Ștefan Mihai Șerb allein entwickelt, ist in Version 1.1.9 erschienen. Nach den Bossen von Akt 1 und Akt 4 wählst du eine von drei Eigenschaften, die dein Held für den Rest des Waffengangs behält. Die Karte zeigt sie, der Held-Bildschirm zeigt, was die nächste Stufe öffnet.
 
 Die sechs Eigenschaften:
 - Dickes Fell: Beginne jeden Kampf mit 3 Rüstung.
@@ -14,7 +14,7 @@ Die sechs Eigenschaften:
 - Tiefer Atemzug: Heile nach jedem gewonnenen Kampf 3 Leben.
 - Letztes Gefecht: Einmal pro Kampf: Fällt dein Held auf 10 Leben oder weniger, erhältst du 5 Rüstung.
 
-Neues Spiel: Der Fraktionsbildschirm ist aufgeräumter. Der gewählte Held hat ein großes Porträt und jede Fraktionskachel zeigt nur eine kurze Zeile. Die Heldenkraft und die Schlüsselwörter stehen unter Details. Das Mehr-Fenster im Hauptmenü hat einen neuen Eintrag: Tritt dem Ardhan-Discord bei. Der Server ist auf Englisch. Die Sprachausgabe hat in allen Sprachen eine gleichmäßigere Lautstärke und beginnt oder endet nicht mehr abrupt. Zu laute Aufnahmen verzerren nicht mehr. Einstellungen hat einen neuen Schalter: Erzählung auf Englisch. Schalte ihn ein um die Stimmen auf Englisch zu hören während der Text in deiner Sprache bleibt. Diverse Fehler behoben.
+Neues Spiel hat einen aufgeräumten Fraktionsbildschirm mit großem Heldenporträt. Tritt dem Ardhan-Discord über Mehr im Hauptmenü bei (auf Englisch). Die Sprachausgabe ist gleichmäßiger laut. Neu in Einstellungen: Erzählung auf Englisch. Diverse Fehler behoben.
 
 In Ardhan wird auf einem Spielfeld gekämpft, mit Dienern, Zaubern, Heldenkraft und Manakurve. Jeder Lauf führt über verzweigte Routen durch sechs Akte, und am Ende jedes Akts wartet ein Boss. Das Spiel hat 12 Fraktionen, 433 sammelbare Karten und 72 Relikte, dazu Aufstieg 1-15, den Modus Heroisch und eine optionale Online-Arena. Oberfläche, Untertitel und Sprachausgabe gibt es in neun Sprachen, auch auf Deutsch.
 

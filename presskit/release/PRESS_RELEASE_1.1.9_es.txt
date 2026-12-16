@@ -4,7 +4,7 @@ Tras los jefes del acto 1 y del acto 4 eliges uno de tres rasgos y tu héroe lo 
 
 16 de diciembre de 2026
 
-Ardhan, un roguelike de construcción de mazos para un jugador, desarrollado por una sola persona, Ștefan Mihai Șerb, recibe la versión 1.1.9. Tras los jefes del acto 1 y del acto 4 eliges uno de tres rasgos y tu héroe lo conserva durante el resto del Embate. El mapa muestra los rasgos que tienes y la pantalla Héroe muestra lo que abre el siguiente nivel.
+Ardhan, un roguelike de construcción de mazos para un jugador, desarrollado por una sola persona, Ștefan Mihai Șerb, recibe la versión 1.1.9. Tras los jefes del acto 1 y del acto 4 eliges uno de tres rasgos y tu héroe lo conserva durante el resto del Embate. El mapa los muestra y la pantalla Héroe dice lo que abre el siguiente nivel.
 
 Los seis rasgos:
 - Piel Gruesa: Empiezas cada batalla con 3 de armadura.
@@ -14,7 +14,7 @@ Los seis rasgos:
 - Respiro Hondo: Recupera 3 de vida tras cada batalla que ganes.
 - Última Resistencia: Una vez por batalla, cuando tu héroe baja a 10 de vida o menos, obtén 5 de armadura.
 
-Nueva partida: la pantalla de facciones está más despejada. El héroe elegido tiene un retrato grande y cada casilla de facción muestra una sola línea corta. El poder de héroe y las palabras clave están en Detalles. El panel Más del menú principal tiene una opción nueva: Únete al Discord de Ardhan. El servidor está en inglés. Las voces de todos los idiomas tienen un volumen más parejo y ya no empiezan ni terminan de golpe. Los clips que sonaban demasiado fuerte ya no se distorsionan. Ajustes tiene un interruptor nuevo: Narración en inglés. Actívalo para oír las voces en inglés mientras el texto sigue en tu idioma. Corregidos varios errores.
+Nueva partida tiene una pantalla de facciones más despejada con un retrato grande del héroe. Únete al Discord de Ardhan desde Más en el menú principal (en inglés). Las voces tienen un volumen más parejo. Nuevo en Ajustes: Narración en inglés. Corregidos varios errores.
 
 En Ardhan se combate en un tablero con esbirros, hechizos, poderes de héroe y curva de maná. Cada partida avanza por mapas ramificados a lo largo de seis actos, con un jefe al final de cada uno. Hay 12 facciones, 433 cartas coleccionables y 72 reliquias, además de Ascensión 1-15, el modo Heroico y una Arena en línea opcional. El juego está traducido a nueve idiomas, con narración de voz en todos ellos.
 
