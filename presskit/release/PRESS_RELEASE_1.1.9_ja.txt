@@ -18,9 +18,9 @@
 
 『Ardhan』の戦闘は、ミニオン、呪文、ヒーローパワー、マナカーブを使って盤面の上で進みます。1回のゲームでは分岐するマップを進んで全6幕を戦い抜き、各幕の最後にはボスが待っています。勢力は12、コレクション対象のカードは433枚、レリックは72種類。アセンション1〜15、ヒロイックモード、任意参加のオンラインのアリーナも収録しています。インターフェース、字幕、音声ナレーションは日本語を含む9言語に対応しています。
 
-『Ardhan』はGoogle Play、Steam、Microsoft Storeでは基本プレイ無料です。ショップでは勢力、コスメティックアイテム、ゲーム内通貨を販売しており、購入前に内容がすべて表示されます。ルートボックスや、ランダムな報酬を有料で販売することはありません。App Store(iPhone、iPad)では、獣と悪魔の勢力を含む有料版です。
+『Ardhan』はGoogle Play、Steam、Microsoft Store、itch.ioでは基本プレイ無料です。ショップでは勢力、コスメティックアイテム、ゲーム内通貨を販売しており、購入前に内容がすべて表示されます。ルートボックスや、ランダムな報酬を有料で販売することはありません。App Store(iPhone、iPad)では、獣と悪魔の勢力を含む有料版です。
 
-バージョン1.1.9は、Google Play(Android)、Steam(Windows、Linux)、Microsoft Store(Windows)にて無料で配信中です。App Storeでは、1.1.9のアップデートがAppleの審査待ちです。App Store版はEU諸国ではまだ配信されていません。
+バージョン1.1.9は、Google Play(Android)、Steam(Windows、Linux)、Microsoft Store(Windows)、itch.io(Windows、Linux)にて無料で配信中です。App Storeでは、1.1.9のアップデートがAppleの審査待ちです。App Store版はEU諸国ではまだ配信されていません。
 
 ヒーローの特性とゲームのスクリーンショット: https://serbstefan-cmyk.github.io/ardhan-support/presskit/
 

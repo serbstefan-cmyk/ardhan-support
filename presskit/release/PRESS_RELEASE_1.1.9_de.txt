@@ -18,9 +18,9 @@ Neues Spiel hat einen aufgeräumten Fraktionsbildschirm mit großem Heldenportr�
 
 In Ardhan wird auf einem Spielfeld gekämpft, mit Dienern, Zaubern, Heldenkraft und Manakurve. Jeder Lauf führt über verzweigte Routen durch sechs Akte, und am Ende jedes Akts wartet ein Boss. Das Spiel hat 12 Fraktionen, 433 sammelbare Karten und 72 Relikte, dazu Aufstieg 1-15, den Modus Heroisch und eine optionale Online-Arena. Oberfläche, Untertitel und Sprachausgabe gibt es in neun Sprachen, auch auf Deutsch.
 
-Ardhan ist kostenlos auf Google Play, Steam und im Microsoft Store. Im Shop gibt es Fraktionen, kosmetische Inhalte und Spielwährung, und jeder Kauf zeigt vor dem Bezahlen, was er enthält. Es gibt keine Lootboxen und keine bezahlten Zufallsbelohnungen. Im App Store (iPhone und iPad) ist Ardhan eine kostenpflichtige Ausgabe, die die Wildtiere und die Dämonen enthält.
+Ardhan ist kostenlos auf Google Play, Steam, im Microsoft Store und auf itch.io. Im Shop gibt es Fraktionen, kosmetische Inhalte und Spielwährung, und jeder Kauf zeigt vor dem Bezahlen, was er enthält. Es gibt keine Lootboxen und keine bezahlten Zufallsbelohnungen. Im App Store (iPhone und iPad) ist Ardhan eine kostenpflichtige Ausgabe, die die Wildtiere und die Dämonen enthält.
 
-Version 1.1.9 ist ab sofort kostenlos auf Google Play (Android), auf Steam (Windows und Linux) und im Microsoft Store (Windows) erhältlich. Im App Store wartet das Update 1.1.9 auf die Prüfung durch Apple. Die App-Store-Ausgabe ist in den Ländern der EU noch nicht erhältlich.
+Version 1.1.9 ist ab sofort kostenlos auf Google Play (Android), auf Steam (Windows und Linux), im Microsoft Store (Windows) und auf itch.io (Windows und Linux) erhältlich. Im App Store wartet das Update 1.1.9 auf die Prüfung durch Apple. Die App-Store-Ausgabe ist in den Ländern der EU noch nicht erhältlich.
 
 Screenshots der Heldeneigenschaften und des Spiels: https://serbstefan-cmyk.github.io/ardhan-support/presskit/
 

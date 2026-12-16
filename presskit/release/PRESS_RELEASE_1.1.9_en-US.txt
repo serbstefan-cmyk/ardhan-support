@@ -18,9 +18,9 @@ The faction screen in New Game is cleaner, with a big portrait of the picked her
 
 In Ardhan, battles are fought on a board with minions, spells, hero powers and a mana curve. Each run crosses branching maps, and every one of the six acts ends with a boss. The game has 12 factions, 433 collectible cards and 72 relics, plus Ascension levels 1 to 15, a Heroic mode and an optional online Arena. The game is translated into nine languages, with voice narration in all of them.
 
-Ardhan is free to play on Google Play, Steam and the Microsoft Store. The shop sells factions, cosmetics and currency, and every purchase shows what it gives before you pay. There are no loot boxes and no paid random rewards. On the App Store, for iPhone and iPad, Ardhan is a paid edition that includes the Beasts and the Demons.
+Ardhan is free to play on Google Play, Steam, the Microsoft Store and itch.io (Windows and Linux). The shop sells factions, cosmetics and currency, and every purchase shows what it gives before you pay. There are no loot boxes and no paid random rewards. On the App Store, for iPhone and iPad, Ardhan is a paid edition that includes the Beasts and the Demons.
 
-Version 1.1.9 is available now on Google Play for Android, on Steam for Windows and Linux, and on the Microsoft Store for Windows. On the App Store, the 1.1.9 update is waiting for Apple's review. The App Store edition is not yet available in EU countries.
+Version 1.1.9 is available now on Google Play for Android, on Steam for Windows and Linux, on the Microsoft Store for Windows, and on itch.io for Windows and Linux. On the App Store, the 1.1.9 update is waiting for Apple's review. The App Store edition is not yet available in EU countries.
 
 Screenshots of hero traits and of the rest of the game: https://serbstefan-cmyk.github.io/ardhan-support/presskit/
 

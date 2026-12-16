@@ -18,9 +18,9 @@ Novo jogo tem uma tela de facções mais limpa com um retrato grande do herói. 
 
 Em Ardhan, as batalhas acontecem em um tabuleiro com lacaios, feitiços, poder heroico e curva de mana. Cada jogo atravessa mapas ramificados ao longo de seis atos, com um chefe no fim de cada um. São 12 facções, 433 cartas colecionáveis e 72 relíquias, além de Ascensão 1-15, o modo Heroico e uma Arena online opcional. Interface, legendas e narração estão disponíveis em nove idiomas, incluindo o português do Brasil.
 
-Ardhan é gratuito no Google Play, na Steam e na Microsoft Store. A loja vende facções, itens cosméticos e moeda, e cada compra mostra o que entrega antes do pagamento. Não há caixas de recompensa nem prêmios aleatórios pagos. Na App Store (iPhone e iPad), Ardhan é uma edição paga que inclui as Feras e os Demônios.
+Ardhan é gratuito no Google Play, na Steam, na Microsoft Store e no itch.io. A loja vende facções, itens cosméticos e moeda, e cada compra mostra o que entrega antes do pagamento. Não há caixas de recompensa nem prêmios aleatórios pagos. Na App Store (iPhone e iPad), Ardhan é uma edição paga que inclui as Feras e os Demônios.
 
-A versão 1.1.9 já pode ser baixada de graça no Google Play (Android), na Steam (Windows e Linux) e na Microsoft Store (Windows). Na App Store, a atualização 1.1.9 aguarda a análise da Apple. A edição da App Store ainda não está disponível nos países da UE.
+A versão 1.1.9 já pode ser baixada de graça no Google Play (Android), na Steam (Windows e Linux), na Microsoft Store (Windows) e no itch.io (Windows e Linux). Na App Store, a atualização 1.1.9 aguarda a análise da Apple. A edição da App Store ainda não está disponível nos países da UE.
 
 Capturas de tela dos traços de herói e do jogo: https://serbstefan-cmyk.github.io/ardhan-support/presskit/
 
